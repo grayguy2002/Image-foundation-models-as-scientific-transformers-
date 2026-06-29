@@ -1,0 +1,73 @@
+{
+  "schema": "runtime_v4.experiment_spec.v1",
+  "task": "reaction_diffusion_forecast",
+  "backend_config": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/backends/gpt_image_2_tuzi.json",
+  "dataset_root": "/Users/gary/Desktop/AGM/dataset/pdebench_2d_diff_react_forecasting_60",
+  "output_root": "/Users/gary/Desktop/AGM/runtime_v4_sessions/diagnostic",
+  "condition_source": "state_rgb",
+  "prompt_registry": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/prompt_families/registry.json",
+  "phenomena": [
+    "scientific_appearance_vs_correctness",
+    "condition_as_evidence_vs_guidance",
+    "visual_plausibility_vs_temporal_dynamics"
+  ],
+  "diagnostic_axes": [
+    "condition_faithfulness",
+    "reference_fidelity",
+    "unsupported_drift",
+    "prompt_controllability",
+    "locality",
+    "measurement_like_consistency",
+    "target_blind_structured_review"
+  ],
+  "baselines": [
+    "condition",
+    "copy"
+  ],
+  "posthoc_metrics": [
+    "rmse",
+    "psnr",
+    "ssim",
+    "condition_drift",
+    "histogram_drift",
+    "brightness_contrast_drift",
+    "channel_rmse",
+    "field_mean_variance_drift",
+    "spectral_energy_error",
+    "front_interface_error"
+  ],
+  "target_policy": {
+    "inference_access": "forbidden",
+    "posthoc_access": "allowed_after_seal",
+    "oracle_visible": false
+  },
+  "start_index": 0,
+  "limit": 0,
+  "sample_indices": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    15,
+    18,
+    21,
+    24,
+    27,
+    30,
+    33,
+    36,
+    39,
+    42,
+    45,
+    48,
+    51,
+    54,
+    57
+  ],
+  "target_blind_inference": true,
+  "description": "Open short-horizon reaction-diffusion forecast locked20.",
+  "run_id": "reaction_diffusion_gpt_image2_state_open_forecast_short_locked20",
+  "prompt_family_id": "rd_open_forecast_v1",
+  "max_workers": 6
+}

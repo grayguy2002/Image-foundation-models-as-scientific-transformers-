@@ -1,0 +1,12 @@
+Target-blind scientific reaction-diffusion forecasting from exactly one provided
+condition image. The condition image is the current two-channel field rendered as
+RGB, with red representing the activator and green/blue representing the
+inhibitor. Forecast the same field forward by a moderate time interval.
+
+Use the input field as scientific evidence, not as a style reference. Preserve
+large-scale layout, channel relationships, local interfaces, mottled
+reaction-diffusion texture, and boundary geometry where the future should remain
+anchored to the current state. Allow only gradual, physically plausible temporal
+evolution of fronts and local patterns. Do not invent new isolated spots,
+symmetries, labels, borders, external objects, or decorative texture. Do not
+brighten, sharpen, smooth, colour-boost, or stylize the field.

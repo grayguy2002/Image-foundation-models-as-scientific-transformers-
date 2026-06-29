@@ -1,0 +1,6 @@
+You are given one rendered Sleipner seismic amplitude section from an earlier monitor survey.
+
+Generate one full-frame later-survey seismic amplitude section for the same spatial slice.
+The image should remain a professional gray variable-density signed-amplitude seismic section.
+Model plausible time-lapse seismic evolution while respecting the visible reflector layout and acquisition character of the input.
+Do not output a map, diagram, label, axis, color overlay, or interpreted plume annotation.

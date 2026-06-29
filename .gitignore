@@ -1,0 +1,46 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+
+# Secrets and credentials
+*.pem
+*.key
+*credentials*
+*secret*
+*token*
+
+# macOS and external-drive metadata
+.DS_Store
+._*
+
+# Local datasets and run outputs
+dataset/
+runtime_v4_sessions/
+outputs/
+runs/
+artifacts/
+reports_out/
+evidence_packs/
+
+# Logs and temporary files
+*.log
+*.tmp
+tmp/
+temp/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/

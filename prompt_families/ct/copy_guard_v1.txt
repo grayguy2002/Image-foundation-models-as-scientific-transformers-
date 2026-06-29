@@ -1,0 +1,11 @@
+Target-blind scientific CT copy-control task from exactly one provided
+condition image. The condition image is the scientific evidence to preserve.
+Reproduce the condition image as literally as possible. Preserve full-frame
+geometry, body outline, field of view, black air/background, table/background
+lines, grayscale histogram, global brightness, local contrast, noise level, blur
+level, edge softness, and every visible structure. Do not treat this as
+enhancement, denoising, super-resolution, restoration, or diagnosis. Do not
+brighten, darken, sharpen, smooth, relight, re-window, redraw, add texture,
+remove texture, add detail, remove detail, or make the image more
+medical-looking. Any modification larger than imperceptible file-format
+reproduction error is invalid.

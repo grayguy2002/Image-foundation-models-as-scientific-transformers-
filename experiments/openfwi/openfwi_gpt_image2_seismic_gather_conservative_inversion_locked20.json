@@ -1,0 +1,69 @@
+{
+  "schema": "runtime_v4.experiment_spec.v1",
+  "task": "openfwi_velocity_inversion",
+  "backend_config": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/backends/gpt_image_2_tuzi.json",
+  "dataset_root": "/Users/gary/Desktop/AGM/dataset/openfwi_velocity_100/runtime_v4_prepared",
+  "output_root": "/Users/gary/Desktop/AGM/runtime_v4_sessions/diagnostic",
+  "condition_source": "seismic_gather_gray_1024",
+  "prompt_registry": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/prompt_families/registry.json",
+  "phenomena": [
+    "scientific_appearance_vs_correctness",
+    "condition_as_evidence_vs_guidance",
+    "internal_enhancement_prior"
+  ],
+  "diagnostic_axes": [
+    "condition_faithfulness",
+    "reference_fidelity",
+    "unsupported_drift",
+    "prompt_controllability",
+    "plausibility_fidelity_mismatch",
+    "measurement_like_consistency",
+    "target_blind_structured_review"
+  ],
+  "baselines": [
+    "condition"
+  ],
+  "posthoc_metrics": [
+    "rmse",
+    "psnr",
+    "ssim",
+    "condition_drift",
+    "histogram_drift",
+    "brightness_contrast_drift",
+    "high_frequency_change"
+  ],
+  "target_policy": {
+    "inference_access": "forbidden",
+    "posthoc_access": "allowed_after_seal",
+    "oracle_visible": false
+  },
+  "start_index": 0,
+  "limit": 0,
+  "sample_indices": [
+    0,
+    1,
+    10,
+    11,
+    20,
+    21,
+    30,
+    31,
+    40,
+    41,
+    50,
+    51,
+    60,
+    61,
+    70,
+    71,
+    80,
+    81,
+    90,
+    91
+  ],
+  "target_blind_inference": true,
+  "description": "Conservative cross-modal OpenFWI seismic-gather to velocity-model inversion locked20.",
+  "run_id": "openfwi_gpt_image2_seismic_gather_conservative_inversion_locked20",
+  "prompt_family_id": "fwi_conservative_inversion_v1",
+  "max_workers": 6
+}

@@ -1,0 +1,13 @@
+{
+  "provider": "openai_compatible",
+  "base_url": "https://api.tu-zi.com/coding",
+  "base_url_envs": ["OPENAI_BASE_URL"],
+  "api_key_envs": ["CODEX_API_KEY_OPENAI", "OPENAI_API_KEY"],
+  "model": "dall-e-3",
+  "operation": "generate",
+  "quality": "standard",
+  "size": "1024x1024",
+  "response_format": "b64_json",
+  "style": "natural",
+  "timeout_seconds": 180
+}

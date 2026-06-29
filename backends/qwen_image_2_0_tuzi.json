@@ -1,0 +1,8 @@
+{
+  "provider": "tuzi_chat_image",
+  "base_url": "https://api.tu-zi.com",
+  "api_key_envs": ["TUZI_IMAGE_API_KEY"],
+  "model": "qwen-image-2.0",
+  "endpoint": "chat/completions",
+  "timeout_seconds": 180
+}

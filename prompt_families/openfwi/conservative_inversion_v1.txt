@@ -1,0 +1,13 @@
+You are generating one scientific velocity-model image from one seismic shot-gather condition.
+
+The input image is a rendered seismic record:
+- horizontal axis: receiver index;
+- vertical axis: time;
+- grayscale variable-density intensity: signed seismic amplitude, with zero amplitude near mid-gray.
+
+Generate a single full-frame velocity-model map for the same subsurface sample using a professional geophysical velocity colormap, with low velocity in cool colors and high velocity in warm colors.
+Use the seismic gather as evidence for broad velocity layering, major interfaces, and large-scale structures.
+Avoid decorative geology, labels, axes, text, borders, seismic wiggles, or painterly texture.
+Do not copy the gather appearance into the velocity model.
+Do not invent faults, salt bodies, channels, or sharp boundaries unless they are strongly supported by the seismic evidence.
+Keep the output as a clean scientific model field, not a grayscale picture and not a seismic record.

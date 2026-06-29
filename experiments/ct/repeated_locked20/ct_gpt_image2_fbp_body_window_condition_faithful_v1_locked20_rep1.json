@@ -1,0 +1,65 @@
+{
+  "schema": "runtime_v4.experiment_spec.v1",
+  "description": "Repeated-generation locked20 replicate 1 for FBP-conditioned condition-faithful CT reconstruction.",
+  "task": "ct_sparse_view",
+  "backend_config": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/backends/gpt_image_2_tuzi.json",
+  "dataset_root": "/Users/gary/Desktop/AGM/dataset/AAPM16/ctm2d_benchmark_datasets/aapm16_test_18view_cvgdiff_default_v1",
+  "output_root": "/Users/gary/Desktop/AGM/runtime_v4_sessions/diagnostic",
+  "run_id": "ct_gpt_image2_fbp_body_window_condition_faithful_v1_locked20_rep1",
+  "condition_source": "fbp_body_window",
+  "prompt_registry": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/prompt_families/registry.json",
+  "prompt_family_id": "ct_condition_faithful_v1",
+  "phenomena": [
+    "condition_as_evidence_vs_guidance",
+    "scientific_appearance_vs_correctness"
+  ],
+  "diagnostic_axes": [
+    "condition_faithfulness",
+    "scientific_fidelity",
+    "prompt_controllability"
+  ],
+  "baselines": [
+    "condition",
+    "domain",
+    "copy"
+  ],
+  "posthoc_metrics": [
+    "rmse",
+    "psnr",
+    "ssim",
+    "condition_drift",
+    "histogram_drift",
+    "brightness_contrast_drift"
+  ],
+  "target_policy": {
+    "inference_access": "forbidden",
+    "posthoc_access": "allowed_after_seal",
+    "oracle_visible": false
+  },
+  "start_index": 0,
+  "limit": 0,
+  "sample_indices": [
+    0,
+    28,
+    55,
+    83,
+    111,
+    138,
+    166,
+    193,
+    221,
+    249,
+    276,
+    304,
+    332,
+    359,
+    387,
+    414,
+    442,
+    470,
+    497,
+    525
+  ],
+  "target_blind_inference": true,
+  "max_workers": 6
+}

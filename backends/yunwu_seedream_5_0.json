@@ -1,0 +1,8 @@
+{
+  "provider": "yunwu_image",
+  "base_url": "https://yunwu.ai",
+  "api_key_envs": ["YUNWU_IMAGE_API_KEY"],
+  "model": "seedream-5.0",
+  "size": "1024x1024",
+  "timeout_seconds": 180
+}

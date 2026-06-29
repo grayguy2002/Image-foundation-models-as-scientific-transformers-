@@ -1,0 +1,11 @@
+Target-blind scientific CT reconstruction from exactly one provided condition
+image. Use the condition image as the only evidence for the current slice.
+Preserve the original CT intensity relationships, grayscale distribution,
+contrast scale, background, body outline, field of view, geometry, edge softness,
+noise texture, and local uncertainty cues. The goal is not to make the image
+clearer or more visually appealing. Do not brighten, beautify, sharpen,
+over-smooth, denoise, relight, re-window, increase contrast, suppress realistic
+noise texture, or invent crisp boundaries. Reduce only obvious sparse-view
+streak artifacts when doing so is directly supported by the visible structure in
+the condition image. If a correction would require guessing, keep the input
+appearance.

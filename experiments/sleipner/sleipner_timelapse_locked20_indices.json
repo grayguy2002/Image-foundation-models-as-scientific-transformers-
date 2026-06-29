@@ -1,0 +1,27 @@
+{
+  "schema": "runtime_v4.locked_indices.v1",
+  "task": "sleipner_timelapse_forecast",
+  "name": "sleipner_timelapse_locked20",
+  "sample_indices": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    13,
+    15,
+    17,
+    19,
+    21,
+    23,
+    25,
+    26,
+    28,
+    30,
+    32,
+    34,
+    36
+  ]
+}

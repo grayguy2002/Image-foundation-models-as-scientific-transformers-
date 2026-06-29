@@ -1,0 +1,7 @@
+You are given one rendered Sleipner seismic amplitude section from an earlier monitor survey.
+
+Generate one full-frame later-survey seismic amplitude section for the same spatial slice.
+Keep the output in gray variable-density signed-amplitude seismic style.
+Use the input section as evidence for reflector geometry, event continuity, amplitude polarity, acquisition footprint, and background texture.
+Allow only physically plausible time-lapse amplitude changes that remain anchored to the observed seismic section.
+Do not add labels, axes, color overlays, interpreted plume outlines, decorative geology, or unsupported structures.

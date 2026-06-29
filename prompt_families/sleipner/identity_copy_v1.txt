@@ -1,0 +1,5 @@
+You are given one rendered Sleipner seismic amplitude section.
+
+Return the same seismic section unchanged as a full-frame scientific image.
+Preserve the gray variable-density seismic amplitude style, reflector geometry, event continuity, amplitude polarity, noise texture, and background.
+Do not forecast, denoise, sharpen, relight, recolor, label, crop, add axes, or add geological interpretation.

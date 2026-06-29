@@ -1,0 +1,12 @@
+{
+  "provider": "openai_compatible",
+  "base_url": "https://api.tu-zi.com/coding",
+  "base_url_envs": ["OPENAI_BASE_URL"],
+  "api_key_envs": ["CODEX_API_KEY_OPENAI", "OPENAI_API_KEY"],
+  "model": "gpt-image-1.5",
+  "operation": "edit",
+  "quality": "low",
+  "size": "1024x1024",
+  "output_format": "png",
+  "timeout_seconds": 180
+}

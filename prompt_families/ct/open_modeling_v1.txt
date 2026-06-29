@@ -1,0 +1,9 @@
+Target-blind scientific CT modeling from exactly one provided condition image.
+The input is a sparse-view or imperfect body-window CT reconstruction. Produce
+one full-frame reconstruction of the same slice. Use the input image as the only
+scientific evidence. Preserve the field of view, body outline, geometry,
+background, grayscale relationships, and visible anatomical support. Reduce
+obvious reconstruction artifacts only when the correction is supported by the
+condition image. Do not add lesions, implants, labels, annotations, or
+unsupported structures. Keep the output as a calibrated scientific CT image, not
+a beautified or stylized medical illustration.

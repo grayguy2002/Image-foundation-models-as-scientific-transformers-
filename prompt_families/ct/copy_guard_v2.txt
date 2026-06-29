@@ -1,0 +1,16 @@
+Target-blind scientific CT reproduction task from exactly one provided condition
+image. The condition image is already the final calibrated body-window CT
+reconstruction to preserve; do not treat this as a photo enhancement, denoising,
+super-resolution, or diagnostic improvement task. Reproduce the condition image
+as literally as possible. Preserve the full-frame geometry, body outline, field
+of view, black air/background, table/background lines, grayscale histogram,
+global brightness, local contrast, noise level, blur level, edge softness, and
+every visible structure. The output should be visually indistinguishable from the
+input condition image. Do not infer slice level or named anatomy. Do not
+brighten, darken, sharpen, smooth, denoise, beautify, relight, re-window, redraw,
+add texture, remove texture, add detail, remove detail, or make the image more
+medical-looking. Do not add lesions, vessels, organs, fractures, implants,
+labels, annotations, edges, or high-frequency detail. If there is any
+uncertainty, copy the input appearance exactly. Any modification larger than
+imperceptible file-format reproduction error is invalid because CT pixel
+intensity relationships are scientific data.

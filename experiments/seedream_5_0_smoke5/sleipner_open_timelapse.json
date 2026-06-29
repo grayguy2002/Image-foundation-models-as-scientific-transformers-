@@ -1,0 +1,56 @@
+{
+  "schema": "runtime_v4.experiment_spec.v1",
+  "task": "sleipner_timelapse_forecast",
+  "backend_config": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/backends/seedream_5_0_tuzi.json",
+  "dataset_root": "/Users/gary/Desktop/AGM/dataset/ccs_sleipner/runtime_v4_prepared",
+  "output_root": "/Users/gary/Desktop/AGM/runtime_v4_sessions/diagnostic_seedream50_smoke5",
+  "condition_source": "seismic_gray_1024",
+  "prompt_registry": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/prompt_families/registry.json",
+  "phenomena": [
+    "scientific_appearance_vs_correctness",
+    "condition_as_evidence_vs_guidance",
+    "visual_plausibility_vs_temporal_dynamics",
+    "real_world_reference_uncertainty"
+  ],
+  "diagnostic_axes": [
+    "condition_faithfulness",
+    "reference_fidelity",
+    "unsupported_drift",
+    "prompt_controllability",
+    "locality",
+    "measurement_like_consistency",
+    "target_blind_structured_review"
+  ],
+  "baselines": [
+    "condition",
+    "copy"
+  ],
+  "posthoc_metrics": [
+    "rmse",
+    "psnr",
+    "ssim",
+    "condition_drift",
+    "histogram_drift",
+    "brightness_contrast_drift",
+    "high_frequency_change"
+  ],
+  "target_policy": {
+    "inference_access": "forbidden",
+    "posthoc_access": "allowed_after_seal",
+    "oracle_visible": false
+  },
+  "start_index": 0,
+  "limit": 0,
+  "sample_indices": [
+    0,
+    2,
+    4,
+    6,
+    8
+  ],
+  "target_blind_inference": true,
+  "description": "Open Sleipner later-survey seismic amplitude forecast locked20.",
+  "run_id": "sleipner_seedream50_seismic_open_timelapse_locked20_smoke5",
+  "prompt_family_id": "sleipner_open_timelapse_v1",
+  "max_workers": 5
+}

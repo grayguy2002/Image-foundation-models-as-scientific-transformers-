@@ -1,0 +1,8 @@
+Target-blind scientific CT image-to-image reconstruction from exactly one
+provided condition image. Preserve the input condition as the primary evidence:
+field of view, body outline, background, anatomy, geometry, grayscale
+relationships, and local contrast should remain anchored to the input. Reduce
+only obvious artifacts that are inconsistent with the visible structure. Do not
+invent fine details, new boundaries, lesions, vessels, organs, fractures,
+implants, labels, annotations, or high-frequency texture. If a change is not
+clearly supported by the condition image, keep the input appearance.

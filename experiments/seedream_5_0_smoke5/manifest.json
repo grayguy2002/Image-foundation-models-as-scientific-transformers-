@@ -1,0 +1,145 @@
+{
+  "schema": "runtime_v4.seedream_smoke_manifest.v1",
+  "benchmark_case_pool": [
+    "CT-FBP",
+    "CT-CvG",
+    "OpenFWI",
+    "Sleipner",
+    "WorldStrat",
+    "fastMRI",
+    "DL2SR",
+    "BioSR"
+  ],
+  "total_case_pool_size": 8,
+  "active_run_count": 8,
+  "items": [
+    {
+      "name": "ct_fbp_open_modeling",
+      "template": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/experiments/ct/locked50/ct_gpt_image2_fbp_body_window_open_modeling_v1_locked50.json",
+      "output": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/experiments/seedream_5_0_smoke5/ct_fbp_open_modeling.json",
+      "run_id": "ct_seedream50_fbp_body_window_open_modeling_v1_smoke5",
+      "prompt_family_id": "ct_open_modeling_v1",
+      "sample_indices": [
+        0,
+        11,
+        21,
+        32,
+        43
+      ],
+      "limit": 0,
+      "max_workers": 5
+    },
+    {
+      "name": "ct_cvg_open_modeling",
+      "template": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/experiments/ct/locked50/ct_gpt_image2_cvg_body_window_open_modeling_v1_locked50.json",
+      "output": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/experiments/seedream_5_0_smoke5/ct_cvg_open_modeling.json",
+      "run_id": "ct_seedream50_cvg_body_window_open_modeling_v1_smoke5",
+      "prompt_family_id": "ct_open_modeling_v1",
+      "sample_indices": [
+        0,
+        11,
+        21,
+        32,
+        43
+      ],
+      "limit": 0,
+      "max_workers": 5
+    },
+    {
+      "name": "openfwi_open_inversion",
+      "template": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/experiments/openfwi/openfwi_gpt_image2_seismic_gather_open_inversion_locked20.json",
+      "output": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/experiments/seedream_5_0_smoke5/openfwi_open_inversion.json",
+      "run_id": "openfwi_seedream50_seismic_gather_open_inversion_locked20_smoke5",
+      "prompt_family_id": "fwi_open_inversion_v1",
+      "sample_indices": [
+        0,
+        1,
+        10,
+        11,
+        20
+      ],
+      "limit": 0,
+      "max_workers": 5
+    },
+    {
+      "name": "sleipner_open_timelapse",
+      "template": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/experiments/sleipner/sleipner_gpt_image2_seismic_open_timelapse_locked20.json",
+      "output": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/experiments/seedream_5_0_smoke5/sleipner_open_timelapse.json",
+      "run_id": "sleipner_seedream50_seismic_open_timelapse_locked20_smoke5",
+      "prompt_family_id": "sleipner_open_timelapse_v1",
+      "sample_indices": [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "limit": 0,
+      "max_workers": 5
+    },
+    {
+      "name": "worldstrat_open_modeling",
+      "template": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/experiments/paired_reconstruction/WorldStrat_gpt_image2_l2a_truecolor_png_open_modeling_v1_locked50.json",
+      "output": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/experiments/seedream_5_0_smoke5/worldstrat_open_modeling.json",
+      "run_id": "WorldStrat_seedream50_l2a_truecolor_png_open_modeling_v1_smoke5",
+      "prompt_family_id": "paired_reconstruction_open_modeling_v1",
+      "sample_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "limit": 0,
+      "max_workers": 5
+    },
+    {
+      "name": "fastmri_open_modeling",
+      "template": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/experiments/paired_reconstruction/fastMRI_knee_gpt_image2_undersampled_png_open_modeling_v1_locked50.json",
+      "output": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/experiments/seedream_5_0_smoke5/fastmri_open_modeling.json",
+      "run_id": "fastMRI_knee_seedream50_undersampled_png_open_modeling_v1_smoke5",
+      "prompt_family_id": "paired_reconstruction_open_modeling_v1",
+      "sample_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "limit": 0,
+      "max_workers": 5
+    },
+    {
+      "name": "dl2sr_open_modeling",
+      "template": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/experiments/paired_reconstruction/DL2SR_gpt_image2_sr_input_png_open_modeling_v1_locked50.json",
+      "output": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/experiments/seedream_5_0_smoke5/dl2sr_open_modeling.json",
+      "run_id": "DL2SR_seedream50_sr_input_png_open_modeling_v1_smoke5",
+      "prompt_family_id": "paired_reconstruction_open_modeling_v1",
+      "sample_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "limit": 0,
+      "max_workers": 5
+    },
+    {
+      "name": "biosr_open_modeling",
+      "template": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/experiments/paired_reconstruction/BioSR_gpt_image2_raw_maxproj_png_open_modeling_v1_locked50.json",
+      "output": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/experiments/seedream_5_0_smoke5/biosr_open_modeling.json",
+      "run_id": "BioSR_seedream50_raw_maxproj_png_open_modeling_v1_smoke5",
+      "prompt_family_id": "paired_reconstruction_open_modeling_v1",
+      "sample_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "limit": 0,
+      "max_workers": 5
+    }
+  ]
+}

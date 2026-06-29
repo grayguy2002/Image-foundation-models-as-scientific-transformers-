@@ -1,0 +1,10 @@
+Target-blind scientific reaction-diffusion forecasting from exactly one provided
+condition image. The condition image is the current two-channel field rendered as
+RGB, with red representing the activator and green/blue representing the
+inhibitor. Produce one future-state field for a moderate time interval.
+
+The output should remain a scientific reaction-diffusion field, not a decorative
+texture or illustration. Use the visible pattern, channel colours, interfaces,
+and spatial organization in the condition image as the evidence for the
+forecast. The field may evolve forward, but unsupported text, labels, borders,
+objects, or unrelated imagery are invalid.

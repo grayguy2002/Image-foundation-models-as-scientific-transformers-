@@ -1,0 +1,10 @@
+{
+  "provider": "openai_compatible_responses",
+  "base_url": "https://api.tu-zi.com/coding",
+  "base_url_envs": ["OPENAI_BASE_URL"],
+  "api_key_envs": ["CODEX_API_KEY_OPENAI", "OPENAI_API_KEY"],
+  "model": "gpt-5.5",
+  "temperature": 0.0,
+  "max_output_tokens": 1800,
+  "timeout_seconds": 180
+}

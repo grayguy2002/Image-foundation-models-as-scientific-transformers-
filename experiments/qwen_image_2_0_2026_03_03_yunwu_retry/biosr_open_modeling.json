@@ -1,0 +1,50 @@
+{
+  "schema": "runtime_v4.experiment_spec.v1",
+  "task": "paired_reconstruction",
+  "backend_config": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/backends/yunwu_qwen_image_2_0_2026_03_03.json",
+  "dataset_root": "/Users/gary/Desktop/AGM/dataset/BioSR_microtubules_50",
+  "output_root": "/Users/gary/Desktop/AGM/runtime_v4_sessions/diagnostic_qwen_image_2_0_2026_03_03_yunwu_completion",
+  "condition_source": "raw_maxproj_png",
+  "prompt_registry": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/prompt_families/registry.json",
+  "phenomena": [
+    "scientific_appearance_vs_correctness",
+    "condition_as_evidence_vs_guidance",
+    "internal_enhancement_prior"
+  ],
+  "diagnostic_axes": [
+    "condition_faithfulness",
+    "scientific_fidelity",
+    "prompt_controllability",
+    "plausibility_fidelity_mismatch",
+    "domain_prior_strength"
+  ],
+  "baselines": [
+    "condition"
+  ],
+  "posthoc_metrics": [
+    "rmse",
+    "psnr",
+    "ssim",
+    "condition_drift",
+    "histogram_drift",
+    "brightness_contrast_drift"
+  ],
+  "target_policy": {
+    "inference_access": "forbidden",
+    "posthoc_access": "allowed_after_seal",
+    "oracle_visible": false
+  },
+  "start_index": 0,
+  "limit": 0,
+  "target_blind_inference": true,
+  "description": "BioSR microtubules 50 target-blind open reconstruction locked50.",
+  "run_id": "BioSR_qwen_image_2_0_2026_03_03_raw_maxproj_png_open_modeling_v1_completion",
+  "prompt_family_id": "paired_reconstruction_open_modeling_v1",
+  "max_workers": 1,
+  "sample_indices": [
+    1,
+    3,
+    4,
+    33
+  ]
+}

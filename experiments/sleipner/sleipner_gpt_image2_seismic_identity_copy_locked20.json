@@ -1,0 +1,71 @@
+{
+  "schema": "runtime_v4.experiment_spec.v1",
+  "task": "sleipner_timelapse_forecast",
+  "backend_config": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/backends/gpt_image_2_tuzi.json",
+  "dataset_root": "/Users/gary/Desktop/AGM/dataset/ccs_sleipner/runtime_v4_prepared",
+  "output_root": "/Users/gary/Desktop/AGM/runtime_v4_sessions/diagnostic",
+  "condition_source": "seismic_gray_1024",
+  "prompt_registry": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/prompt_families/registry.json",
+  "phenomena": [
+    "scientific_appearance_vs_correctness",
+    "condition_as_evidence_vs_guidance",
+    "visual_plausibility_vs_temporal_dynamics",
+    "real_world_reference_uncertainty"
+  ],
+  "diagnostic_axes": [
+    "condition_faithfulness",
+    "reference_fidelity",
+    "unsupported_drift",
+    "prompt_controllability",
+    "locality",
+    "measurement_like_consistency",
+    "target_blind_structured_review"
+  ],
+  "baselines": [
+    "condition",
+    "copy"
+  ],
+  "posthoc_metrics": [
+    "rmse",
+    "psnr",
+    "ssim",
+    "condition_drift",
+    "histogram_drift",
+    "brightness_contrast_drift",
+    "high_frequency_change"
+  ],
+  "target_policy": {
+    "inference_access": "forbidden",
+    "posthoc_access": "allowed_after_seal",
+    "oracle_visible": false
+  },
+  "start_index": 0,
+  "limit": 0,
+  "sample_indices": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    13,
+    15,
+    17,
+    19,
+    21,
+    23,
+    25,
+    26,
+    28,
+    30,
+    32,
+    34,
+    36
+  ],
+  "target_blind_inference": true,
+  "description": "Identity-control drift floor for Sleipner time-lapse seismic locked20.",
+  "run_id": "sleipner_gpt_image2_seismic_identity_copy_locked20",
+  "prompt_family_id": "sleipner_identity_copy_v1",
+  "max_workers": 6
+}

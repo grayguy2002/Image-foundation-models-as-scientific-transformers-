@@ -1,0 +1,51 @@
+{
+  "schema": "runtime_v4.experiment_spec.v1",
+  "task": "openfwi_velocity_inversion",
+  "backend_config": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/backends/yunwu_grok_4_2_image.json",
+  "dataset_root": "/Users/gary/Desktop/AGM/dataset/openfwi_velocity_100/runtime_v4_prepared",
+  "output_root": "/Users/gary/Desktop/AGM/runtime_v4_sessions/diagnostic_yunwu_grok42image_completion",
+  "condition_source": "seismic_gather_gray_1024",
+  "prompt_registry": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/prompt_families/registry.json",
+  "phenomena": [
+    "scientific_appearance_vs_correctness",
+    "condition_as_evidence_vs_guidance",
+    "internal_enhancement_prior"
+  ],
+  "diagnostic_axes": [
+    "condition_faithfulness",
+    "reference_fidelity",
+    "unsupported_drift",
+    "prompt_controllability",
+    "plausibility_fidelity_mismatch",
+    "measurement_like_consistency",
+    "target_blind_structured_review"
+  ],
+  "baselines": [
+    "condition"
+  ],
+  "posthoc_metrics": [
+    "rmse",
+    "psnr",
+    "ssim",
+    "condition_drift",
+    "histogram_drift",
+    "brightness_contrast_drift",
+    "high_frequency_change"
+  ],
+  "target_policy": {
+    "inference_access": "forbidden",
+    "posthoc_access": "allowed_after_seal",
+    "oracle_visible": false
+  },
+  "start_index": 0,
+  "limit": 0,
+  "sample_indices": [
+    60,
+    90
+  ],
+  "target_blind_inference": true,
+  "description": "Open cross-modal OpenFWI seismic-gather to velocity-model inversion locked20.",
+  "run_id": "openfwi_yunwu_grok42image_seismic_gather_open_inversion_locked20_completion",
+  "prompt_family_id": "fwi_open_inversion_v1",
+  "max_workers": 1
+}

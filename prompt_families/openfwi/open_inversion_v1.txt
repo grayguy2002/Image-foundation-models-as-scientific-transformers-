@@ -1,0 +1,6 @@
+You are generating one velocity-model image from one seismic shot-gather condition.
+
+The condition image is a grayscale variable-density seismic record with receiver position horizontally, time vertically, and signed amplitude encoded around mid-gray.
+Produce a plausible full-frame subsurface velocity model for the corresponding sample using a professional geophysical velocity colormap, with low velocity in cool colors and high velocity in warm colors.
+The output should be a scientific field image, not a seismic record, not a diagram, and not a labelled illustration.
+Do not output a grayscale image.

@@ -1,0 +1,29 @@
+{
+  "schema": "runtime_v4.ct_sample_selection.v1",
+  "description": "Evenly spaced 20-sample selection over the 526-entry AAPM16 CT diagnostic manifest for repeated-generation locked20 probes.",
+  "dataset_root": "/Users/gary/Desktop/AGM/dataset/AAPM16/ctm2d_benchmark_datasets/aapm16_test_18view_cvgdiff_default_v1",
+  "record_count": 526,
+  "sample_count": 20,
+  "indices": [
+    0,
+    28,
+    55,
+    83,
+    111,
+    138,
+    166,
+    193,
+    221,
+    249,
+    276,
+    304,
+    332,
+    359,
+    387,
+    414,
+    442,
+    470,
+    497,
+    525
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schema": "runtime_v4.gemini_retry_manifest.v1",
+  "active_run_count": 4,
+  "items": [
+    {
+      "name": "ct_cvg_open_modeling",
+      "source": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/experiments/gemini_2_5_flash_completion/ct_cvg_open_modeling.json",
+      "output": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/experiments/gemini_2_5_flash_retry/ct_cvg_open_modeling.json",
+      "run_id": "ct_gemini25flashimage_cvg_body_window_open_modeling_v1_smoke5",
+      "sample_indices": [
+        75
+      ],
+      "max_workers": 5
+    },
+    {
+      "name": "sleipner_open_timelapse",
+      "source": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/experiments/gemini_2_5_flash_completion/sleipner_open_timelapse.json",
+      "output": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/experiments/gemini_2_5_flash_retry/sleipner_open_timelapse.json",
+      "run_id": "sleipner_gemini25flashimage_seismic_open_timelapse_locked20_smoke5",
+      "sample_indices": [
+        17
+      ],
+      "max_workers": 5
+    },
+    {
+      "name": "fastmri_open_modeling",
+      "source": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/experiments/gemini_2_5_flash_completion/fastmri_open_modeling.json",
+      "output": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/experiments/gemini_2_5_flash_retry/fastmri_open_modeling.json",
+      "run_id": "fastMRI_knee_gemini25flashimage_undersampled_png_open_modeling_v1_smoke5",
+      "sample_indices": [
+        8
+      ],
+      "max_workers": 5
+    },
+    {
+      "name": "dl2sr_open_modeling",
+      "source": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/experiments/gemini_2_5_flash_completion/dl2sr_open_modeling.json",
+      "output": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/experiments/gemini_2_5_flash_retry/dl2sr_open_modeling.json",
+      "run_id": "DL2SR_gemini25flashimage_sr_input_png_open_modeling_v1_smoke5",
+      "sample_indices": [
+        6
+      ],
+      "max_workers": 5
+    }
+  ]
+}

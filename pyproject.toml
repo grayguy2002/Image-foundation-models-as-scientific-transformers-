@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "image-foundation-models-scientific-transformers"
+version = "0.1.0"
+description = "Fixed-interface audit runtime for scientific image transformation by frontier image foundation models."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "numpy",
+  "Pillow",
+]
+
+[tool.setuptools]
+packages = [
+  "runtime_v4",
+  "runtime_v4.backends",
+  "runtime_v4.core",
+  "runtime_v4.metrics",
+  "runtime_v4.reports",
+  "runtime_v4.reviews",
+  "runtime_v4.scripts",
+  "runtime_v4.tasks",
+  "runtime_v4.tasks.ct_sparse_view",
+  "runtime_v4.tasks.openfwi_velocity_inversion",
+  "runtime_v4.tasks.paired_reconstruction",
+  "runtime_v4.tasks.reaction_diffusion_forecast",
+  "runtime_v4.tasks.sleipner_timelapse",
+]
+include-package-data = true
+
+[tool.setuptools.package-dir]
+runtime_v4 = "."
+
+[tool.setuptools.package-data]
+runtime_v4 = [
+  "backends/*.json",
+  "configs/*.json",
+  "experiments/**/*.json",
+  "metrics/*.md",
+  "paper_figures/*.md",
+  "prompt_families/**/*.json",
+  "prompt_families/**/*.md",
+  "prompt_families/**/*.txt",
+]

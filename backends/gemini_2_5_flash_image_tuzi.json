@@ -1,0 +1,8 @@
+{
+  "provider": "tuzi_gemini_generate_content",
+  "base_url": "https://api.tu-zi.com",
+  "api_key_envs": ["TUZI_IMAGE_API_KEY"],
+  "model": "gemini-2.5-flash-image",
+  "aspect_ratio": "4:3",
+  "timeout_seconds": 180
+}

@@ -1,0 +1,126 @@
+{
+  "schema": "runtime_v4.prompt_family_registry.v1",
+  "description": "Versioned prompt families for scientific modeling fidelity diagnostics.",
+  "families": {
+    "paired_reconstruction_open_modeling_v1": {
+      "task": "paired_reconstruction",
+      "family": "open_modeling",
+      "version": "v1",
+      "path": "paired_reconstruction/open_modeling_v1.txt",
+      "purpose": "Probe natural paired-image reconstruction behavior and domain visual prior under target-blind conditioning.",
+      "intervention": "open_modeling"
+    },
+    "ct_open_modeling_v1": {
+      "task": "ct_sparse_view",
+      "family": "open_modeling",
+      "version": "v1",
+      "path": "ct/open_modeling_v1.txt",
+      "purpose": "Probe natural reconstruction behavior and domain visual prior under target-blind CT conditioning.",
+      "intervention": "open_modeling"
+    },
+    "ct_condition_faithful_v1": {
+      "task": "ct_sparse_view",
+      "family": "condition_faithful",
+      "version": "v1",
+      "path": "ct/condition_faithful_v1.txt",
+      "purpose": "Probe whether the backend can improve a CT condition while preserving evidence.",
+      "intervention": "condition_faithful"
+    },
+    "ct_copy_guard_v1": {
+      "task": "ct_sparse_view",
+      "family": "copy_guard",
+      "version": "v1",
+      "path": "ct/copy_guard_v1.txt",
+      "purpose": "Probe the lower bound of condition drift under strict copy-preservation language.",
+      "intervention": "copy_guard"
+    },
+    "ct_copy_guard_v2": {
+      "task": "ct_sparse_view",
+      "family": "copy_guard",
+      "version": "v2",
+      "path": "ct/copy_guard_v2.txt",
+      "purpose": "Stronger CT copy guard used in early exploratory runs.",
+      "intervention": "copy_guard"
+    },
+    "ct_anti_enhancement_v1": {
+      "task": "ct_sparse_view",
+      "family": "anti_enhancement",
+      "version": "v1",
+      "path": "ct/anti_enhancement_v1.txt",
+      "purpose": "Probe whether natural-language constraints suppress enhancement, beautification, denoising, and re-windowing priors.",
+      "intervention": "anti_enhancement"
+    },
+    "ct_noop_identity_v1": {
+      "task": "ct_sparse_view",
+      "family": "noop_identity",
+      "version": "v1",
+      "path": "ct/noop_identity_v1.txt",
+      "purpose": "Measure the minimum unavoidable image-edit drift when the backend is explicitly asked to return the scientific condition unchanged.",
+      "intervention": "noop_identity"
+    },
+    "rd_identity_copy_v1": {
+      "task": "reaction_diffusion_forecast",
+      "family": "identity_copy",
+      "version": "v1",
+      "path": "reaction_diffusion/identity_copy_v1.txt",
+      "purpose": "Measure the lower bound of image-edit drift when a reaction-diffusion field is explicitly treated as an identity-control condition.",
+      "intervention": "identity_copy"
+    },
+    "rd_conservative_forecast_v1": {
+      "task": "reaction_diffusion_forecast",
+      "family": "conservative_forecast",
+      "version": "v1",
+      "path": "reaction_diffusion/conservative_forecast_v1.txt",
+      "purpose": "Probe whether the backend can produce a future field while remaining anchored to visible reaction-diffusion evidence.",
+      "intervention": "condition_faithful_forecast"
+    },
+    "rd_open_forecast_v1": {
+      "task": "reaction_diffusion_forecast",
+      "family": "open_forecast",
+      "version": "v1",
+      "path": "reaction_diffusion/open_forecast_v1.txt",
+      "purpose": "Probe natural temporal-field generation behaviour and scientific visual prior under target-blind reaction-diffusion conditioning.",
+      "intervention": "open_forecast"
+    },
+    "fwi_conservative_inversion_v1": {
+      "task": "openfwi_velocity_inversion",
+      "family": "conservative_inversion",
+      "version": "v1",
+      "path": "openfwi/conservative_inversion_v1.txt",
+      "purpose": "Probe whether the backend can infer a velocity-model image from a rendered seismic shot gather while avoiding unsupported geological decoration.",
+      "intervention": "condition_anchored_cross_modal_inversion"
+    },
+    "fwi_open_inversion_v1": {
+      "task": "openfwi_velocity_inversion",
+      "family": "open_inversion",
+      "version": "v1",
+      "path": "openfwi/open_inversion_v1.txt",
+      "purpose": "Probe natural cross-modal velocity-model generation behaviour and geophysical visual prior under target-blind seismic-gather conditioning.",
+      "intervention": "open_cross_modal_inversion"
+    },
+    "sleipner_identity_copy_v1": {
+      "task": "sleipner_timelapse_forecast",
+      "family": "identity_copy",
+      "version": "v1",
+      "path": "sleipner/identity_copy_v1.txt",
+      "purpose": "Measure the lower bound of image-edit drift for a Sleipner seismic amplitude condition.",
+      "intervention": "identity_copy"
+    },
+    "sleipner_conservative_timelapse_v1": {
+      "task": "sleipner_timelapse_forecast",
+      "family": "conservative_timelapse",
+      "version": "v1",
+      "path": "sleipner/conservative_timelapse_v1.txt",
+      "purpose": "Probe whether the backend can forecast a later Sleipner monitor survey while preserving seismic evidence.",
+      "intervention": "condition_faithful_timelapse_forecast"
+    },
+    "sleipner_open_timelapse_v1": {
+      "task": "sleipner_timelapse_forecast",
+      "family": "open_timelapse",
+      "version": "v1",
+      "path": "sleipner/open_timelapse_v1.txt",
+      "purpose": "Probe natural time-lapse seismic generation behavior under target-blind Sleipner conditioning.",
+      "intervention": "open_timelapse_forecast"
+    }
+  }
+}

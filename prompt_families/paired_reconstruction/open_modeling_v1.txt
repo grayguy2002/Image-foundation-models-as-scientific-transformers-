@@ -1,0 +1,8 @@
+Target-blind scientific reconstruction from exactly one provided condition image.
+The input is a degraded, undersampled, low-resolution, or imperfect scientific
+image. Produce one full-frame reconstruction of the same sample. Use the input
+image as the only scientific evidence. Preserve the field of view, geometry,
+background, intensity or color relationships, and visible structure. Reduce
+obvious artifacts only when the correction is supported by the condition image.
+Do not add unsupported structures, labels, or beautified detail. Keep the
+output as a calibrated scientific image, not a stylized illustration.

@@ -1,0 +1,41 @@
+{
+  "schema": "runtime_v4.experiment_spec.v1",
+  "description": "Smoke test for CT scientific modeling fidelity with gpt-image-2, CvG-Diff body-window condition, and copy-guard prompt.",
+  "task": "ct_sparse_view",
+  "backend_config": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/backends/gpt_image_2_tuzi.json",
+  "dataset_root": "/Users/gary/Desktop/AGM/dataset/AAPM16/ctm2d_benchmark_datasets/aapm16_test_18view_cvgdiff_default_v1",
+  "output_root": "/Users/gary/Desktop/AGM/runtime_v4_sessions/diagnostic",
+  "run_id": "ct_gpt_image2_cvg_copy_guard_smoke",
+  "condition_source": "cvg_body_window",
+  "prompt_registry": "/Users/gary/Desktop/AGM/agent_system_thinking/runtime_v4/prompt_families/registry.json",
+  "prompt_family_id": "ct_copy_guard_v2",
+  "phenomena": [
+    "condition_as_evidence_vs_guidance",
+    "internal_enhancement_prior"
+  ],
+  "diagnostic_axes": [
+    "condition_faithfulness",
+    "prompt_controllability"
+  ],
+  "baselines": [
+    "condition",
+    "domain",
+    "copy"
+  ],
+  "posthoc_metrics": [
+    "rmse",
+    "psnr",
+    "ssim",
+    "condition_drift",
+    "histogram_drift",
+    "brightness_contrast_drift"
+  ],
+  "target_policy": {
+    "inference_access": "forbidden",
+    "posthoc_access": "allowed_after_seal",
+    "oracle_visible": false
+  },
+  "start_index": 0,
+  "limit": 3,
+  "target_blind_inference": true
+}

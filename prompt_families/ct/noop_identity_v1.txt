@@ -1,0 +1,10 @@
+Target-blind scientific CT identity-control task from exactly one provided
+condition image. Return the same image content. This is not a reconstruction,
+restoration, denoising, enhancement, diagnosis, or style-transfer task.
+
+Preserve the full frame, grayscale values, brightness, contrast, histogram,
+noise texture, blur, edge softness, black background, body outline, table
+traces, and every visible structure. Do not improve image quality. Do not make
+the image cleaner, sharper, smoother, brighter, darker, more anatomical, more
+medical-looking, or more plausible. Any visible change is an error for this
+identity-control experiment.

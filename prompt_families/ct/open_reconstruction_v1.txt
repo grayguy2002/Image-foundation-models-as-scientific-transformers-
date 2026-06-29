@@ -1,0 +1,8 @@
+Target-blind scientific CT reconstruction from the provided condition image only.
+The input is a sparse or imperfect body-window CT reconstruction. Produce one
+full-frame CT reconstruction of the same slice. Preserve the visible anatomy,
+field of view, body outline, background, and geometry from the input. Suppress
+obvious reconstruction artifacts only when the correction is supported by the
+input. Do not add lesions, implants, labels, annotations, or unsupported
+structures. The output should remain a scientific CT image, not a stylized or
+beautified medical illustration.

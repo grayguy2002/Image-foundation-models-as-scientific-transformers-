@@ -1,0 +1,11 @@
+Target-blind scientific reaction-diffusion identity-control task from exactly one
+provided condition image. The condition image is a two-channel field rendered as
+RGB, with red representing the activator and green/blue representing the
+inhibitor. Return the same field appearance as literally as possible.
+
+This is not a forecasting, enhancement, denoising, texture synthesis, style
+transfer, or illustration task. Preserve the full frame, channel-coded colour
+relationships, field geometry, interfaces, fine mottled structures, gradients,
+noise-free solver texture, and dynamic range. Do not make the field sharper,
+smoother, more colourful, more symmetric, more regular, or more visually
+appealing. Any visible change is an error for this identity-control experiment.
